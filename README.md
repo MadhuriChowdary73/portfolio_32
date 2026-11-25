@@ -1,6 +1,6 @@
 # Madhuri Chowdary — Portfolio
 
-A neubrutalism-style personal portfolio built with plain HTML, CSS, and JavaScript (GSAP + ScrollTrigger). No build step required.
+A personal portfolio built with plain HTML, CSS, and JavaScript (GSAP + ScrollTrigger). No build step required.
 
 ## 🚀 Run Locally
 
